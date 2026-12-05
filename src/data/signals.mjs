@@ -1,5 +1,60 @@
 export const curatedSignals = [
   {
+    id: 'dont-die-in-action-pqc-quote',
+    title:
+      '“Whatever is happening with this, I kinda like it… is Don’t Die in action”: Johnson quote-posts the eight-company joint statement on post-quantum cryptography migration (Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle) and claims the coordination event for the movement — “a live drill for humans as we enter phase transition” — with zero health content anywhere in the quote or the gloss',
+    date: '2026-12-04',
+    badge: 'Ideology',
+    kind: 'tweet',
+    topic: 'Don’t Die ideology / AI-industry coordination / post-quantum cryptography / movement positioning',
+    summary:
+      'Johnson quote-posted an industry coordination statement (750 likes, 31 reposts, 52 replies at re-read; 665 likes, 25 reposts, 47 replies at the 01:16 UTC December 4 raw-batch-capture read; December 3, 14:12 UTC, with a photo attachment that was not downloaded): “Whatever is happening with this, I kinda like it. / > akin to finding early disease risk in the body / > preventative versus catastrophe response / > cooperation among fierce competitors / > a live drill for humans as we enter phase transition / > is Don’t Die in action.” The quoted post is real and verified: Anthropic’s December 3, 03:18 UTC joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle supporting U.S. government guidance urging migration to NIST post-quantum-cryptography standards (87,951 likes, 16,668 reposts at re-read) — an internet-security coordination event, not a health event. The gloss is the movement’s territorial claim applied to an AI-industry moment: the same AI-progress-to-mortality frame as the December 1 CellGemma endorsement, extended from a research tool to a coordination event, with the feed’s first public AI-lab-affiliated post since that endorsement. Boundaries: post-quantum migration is cryptography infrastructure, not medicine; “akin to finding early disease risk in the body” is an analogy the movement asserts, not a demonstrated parallel; “a live drill for humans as we enter phase transition” is the superintelligence-transition premise the movement asserts and never establishes; nothing in the quoted statement or the gloss makes any health claim, and the engagement figures are author-stated. The dashboard records an attributed movement-positioning quote with a verified referent — not evidence about any health outcome, an AI-industry endorsement of Don’t Die, or medical advice.',
+    href: '/knowledge/dont-die/',
+    tweetId: '2128492574319284469',
+    confidence: 'medium',
+    sources: [
+      'https://x.com/bryan_johnson/status/2128492574319284469',
+      'https://x.com/AnthropicAI/status/2128328091781226844',
+    ],
+  },
+  {
+    id: 'cryopreserved-2050-hypothetical',
+    title:
+      '“If you could be cryopreserved today with a 100% guarantee of waking up in 2050, would you do it?”: the feed’s second direct cryonics-adjacent question, and its most-answered post of the window (1,069 replies) — with a same-evening self-reply reading the room as “a deep loyalty to the present and a deep discount of the future,” the time-preference frame the movement argues against',
+    date: '2026-12-03',
+    badge: 'Opinion',
+    kind: 'tweet',
+    topic: 'Cryopreservation hypothetical / time preference / audience sentiment / movement ideology',
+    summary:
+      'Johnson posted a direct audience question (3,174 likes, 49 reposts, 1,069 replies at re-read; 2,273 likes, 36 reposts, 875 replies at the 01:16 UTC December 4 raw-batch-capture read; December 3, 17:05 UTC): “If you could be cryopreserved today with a 100% guarantee of waking up in 2050, would you do it?” — the feed’s second cryonics-adjacent question after the November 26 death-optional anchor, and the window’s most-answered post. His same-evening self-reply (165 likes at re-read; 47 at raw; 21:55 UTC): “seems the most common sentiment is a deep loyalty to the present and a deep discount of the future” — is the time-preference frame the movement argues against (the November 29 expected-life asymmetry post’s poker arithmetic), stated as his read of his own replies rather than measured data. Boundaries: a hypothetical whose premise is counterfactual — no cryonics provider offers any guarantee of revival, no human has ever been revived from cryopreservation, and the 2050 date is the post’s own; “the most common sentiment” is the author’s characterization of an unanalyzed reply thread, not a survey; the question carries no health claim or data. The dashboard records an attributed hypothetical and self-attributed audience characterization — not evidence about cryonics feasibility, a reader decision framework, or medical advice.',
+    href: '/knowledge/bryan-johnson/',
+    tweetId: '2128536118610297275',
+    confidence: 'medium',
+    sources: [
+      'https://x.com/bryan_johnson/status/2128536118610297275',
+      'https://x.com/bryan_johnson/status/2128609203921277385',
+    ],
+  },
+  {
+    id: 'buffett-death-response',
+    title:
+      '“death is a terrible thing”: the movement’s core premise voiced over a real verified mortality — Johnson quote-posts The Kobeissi Letter’s Warren Buffett obituary news (verified: Buffett died December 1, 2026 at 96, per Berkshire Hathaway’s official release), and the one-liner drew 4,772 likes and 509 replies at re-read',
+    date: '2026-12-03',
+    badge: 'Ideology',
+    kind: 'tweet',
+    topic: 'Death framing / Don’t Die ideology / Buffett obituary response / engagement record',
+    summary:
+      'Johnson quote-posted The Kobeissi Letter’s obituary news (4,772 likes, 120 reposts, 509 replies at re-read; 3,959 likes, 97 reposts, 466 replies at the 01:16 UTC December 3 raw-batch-capture read; December 2, 14:46 UTC): “death is a terrible thing,” quoting “BREAKING: Warren Buffett has passed away at the age of 96. / Rest in peace to the greatest investor of all time.” The referent verifies exactly: Berkshire Hathaway’s official December 1, 2026 press release (berkshirehathaway.com/dec0126.pdf) announced that Warren E. Buffett “passed away peacefully today at the age of 96,” with Reuters, AP, BBC, and Wikipedia all recording December 1, 2026 as the death date — the same day as the Kobeissi post. The post is the Don’t Die ideology in five words — the movement’s most-shared anti-death one-liner landing on a high-profile billionaire’s obituary news, the same “death as the enemy” frame as the November 26 death-optional question and the November 24 “staying alive is the only plan that can’t be wrong” aphorism. Boundaries: no health claim, no data, and no reference to any life-extension technology; “death is a terrible thing” is an axiom of the movement, not a checkable claim; the engagement figures are author-stated and drift. The dashboard records an attributed ideology response with a verified obituary referent — not evidence about any health outcome, mortality claim, or medical advice.',
+    href: '/knowledge/dont-die/',
+    tweetId: '2128138690572800329',
+    confidence: 'medium',
+    sources: [
+      'https://x.com/bryan_johnson/status/2128138690572800329',
+      'https://x.com/KobeissiLetter/status/2127901740410478810',
+      'https://www.berkshirehathaway.com/dec0126.pdf',
+    ],
+  },
+  {
     id: 'cellgemma-demis-alive-endorsement',
     title:
       '“Makes me happy that Demis uses his intellect help people stay alive”: the movement’s AI-progress frame lands on a real research release — Johnson quote-posts Demis Hassabis’s CellGemma announcement (an Apache-licensed model that predicts how human cells react to medicines, “already identifying drugs that make resistant tumor cells responsive to CAR-T immunotherapy”), the feed’s first explicit endorsement of an AI-for-medicine release through the Don’t Die lens',
@@ -3393,8 +3448,10 @@ export const watchQueue = [
 ];
 
 export const sourceCounts = [
-  { label: 'Live Bird timeline audit', value: '16', detail: '16 Nov 29–Dec 2 posts reviewed via read-only bird user-tweets audit plus the December 1 and December 2 raw batch captures (five genuinely new top-level items after the December 1, 01:06 UTC longevity-methods tier-chart boundary, spanning December 1–2 UTC — the December 1, 03:12 UTC psychedelics longevity-therapy retrospective; the December 1, 03:24 UTC dunking power-versus-strength reply; the December 1, 19:01 UTC resting-heart-rate checklist; the December 1, 23:49 UTC GLP-1 food-system 2050 model relay; and the December 2, 00:02 UTC CellGemma endorsement, the newest item on the timeline at audit time)' },
-  { label: 'Sources verified this pass', value: '5', detail: '5 sources matched · Henry, Jaacks, Waxenberg, … Alexander, “Impacts of medications for obesity on global health and the environment,” Nature Communications, published November 19, 2026 (10.1038/s41467-026-79412-w; University of Aberdeen with Edinburgh and SRUC; LandSyMM global food-system model — 6.6M avoided deaths, 31.7 Mha natural land, 30.4 Mt fertilizer and 185.8 km³ irrigation ceilings, 11.6%/11.4% calorie-supply reductions — every number in the GLP-1 2050 relay, verified against the paper full text and Aberdeen’s release) + Araújo, Kunutsor, Eijsvogels, Myers, Laukkanen, et al., “Muscle Power Versus Strength as a Predictor of Mortality in Middle-Aged and Older Men and Women,” Mayo Clinic Proceedings 2025;100(8):1319–1331 (10.1016/j.mayocp.2025.02.015; CLINIMEX 3,889 adults, 10.8-year follow-up — relative power at mortality HR 5.88 versus strength 1.62 — the dunking reply’s mortality source) + the CMAJ resting-heart-rate meta-analysis (10.1503/cmaj.150535; 46 studies, 1,246,203 participants, 78,349 deaths — RR 1.09 per 10 bpm, 1.45 above 80 bpm — the checklist’s mortality direction) + the sauna plasma-volume literature (Scoon et al., JSAMS 2007, +7.1% plasma volume in six runners; Stanley et al., EJAP 2015, +17.8% peak in seven cyclists — the checklist’s “10–20%” band) + Demis Hassabis’s CellGemma announcement with Google DeepMind’s same-day release post (Apache-licensed medicine-response prediction model on Gemma 4 — the endorsement’s referents, matched in the raw corpus)' },
+  { label: 'Live Bird timeline audit', value: '24', detail: '24 Nov 27–Dec 4 posts reviewed via read-only bird user-tweets audit plus the December 3, 4, and 5 raw batch captures (seven genuinely new top-level items after the December 2, 00:02 UTC CellGemma boundary, spanning December 2–4 UTC — the December 2, 14:46 UTC Buffett-death response; the December 2, 22:24 UTC Spotify listening-age quote; the December 3, 02:37 UTC six-step self-management listicle with its five same-minute step replies; the December 3, 14:12 UTC “Don’t Die in action” post-quantum-cryptography quote-post; the December 3, 17:05 UTC cryopreservation hypothetical with its 21:55 UTC time-preference self-reply; and the December 4, 20:32 UTC “2027 gonna be most insane in history” post, the newest item on the timeline at audit time)' },
+  { label: 'Sources verified this pass', value: '3', detail: '3 sources matched · Berkshire Hathaway’s official December 1, 2026 press release (berkshirehathaway.com/dec0126.pdf) announcing Warren E. Buffett “passed away peacefully today at the age of 96,” corroborated by Reuters, AP, BBC, and Wikipedia all recording December 1, 2026 as the death date — the Buffett-death response’s referent, matched against The Kobeissi Letter’s quoted post + Anthropic’s December 3, 03:18 UTC joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle supporting U.S. government guidance urging migration to NIST post-quantum-cryptography standards (read live at 87,951 likes, 16,668 reposts — the “Don’t Die in action” quote-post’s referent) + @JimmyWhetzel’s “spotify listening age went from 35 to 19” post (read live at 54,329 likes — the Spotify quote’s referent, with the “listening age” figure itself left as Spotify marketing copy, not checked)' },
+  { label: 'Prior audit window', value: '16', detail: '16 Nov 29–Dec 2 posts reviewed last pass via read-only bird user-tweets audit plus the December 1 and December 2 raw batch captures (five genuinely new top-level items after the December 1, 01:06 UTC longevity-methods tier-chart boundary, spanning December 1–2 UTC — the December 1, 03:12 UTC psychedelics longevity-therapy retrospective; the December 1, 03:24 UTC dunking power-versus-strength reply; the December 1, 19:01 UTC resting-heart-rate checklist; the December 1, 23:49 UTC GLP-1 food-system 2050 model relay; and the December 2, 00:02 UTC CellGemma endorsement, the prior pass’s newest item)' },
+  { label: 'Prior sources verified', value: '5', detail: '5 sources matched last pass · Henry, Jaacks, Waxenberg, … Alexander, “Impacts of medications for obesity on global health and the environment,” Nature Communications, published November 19, 2026 (10.1038/s41467-026-79412-w; University of Aberdeen with Edinburgh and SRUC; LandSyMM global food-system model — 6.6M avoided deaths, 31.7 Mha natural land, 30.4 Mt fertilizer and 185.8 km³ irrigation ceilings, 11.6%/11.4% calorie-supply reductions — every number in the GLP-1 2050 relay, verified against the paper full text and Aberdeen’s release) + Araújo, Kunutsor, Eijsvogels, Myers, Laukkanen, et al., “Muscle Power Versus Strength as a Predictor of Mortality in Middle-Aged and Older Men and Women,” Mayo Clinic Proceedings 2025;100(8):1319–1331 (10.1016/j.mayocp.2025.02.015; CLINIMEX 3,889 adults, 10.8-year follow-up — relative power at mortality HR 5.88 versus strength 1.62 — the dunking reply’s mortality source) + the CMAJ resting-heart-rate meta-analysis (10.1503/cmaj.150535; 46 studies, 1,246,203 participants, 78,349 deaths — RR 1.09 per 10 bpm, 1.45 above 80 bpm — the checklist’s mortality direction) + the sauna plasma-volume literature (Scoon et al., JSAMS 2007, +7.1% plasma volume in six runners; Stanley et al., EJAP 2015, +17.8% peak in seven cyclists — the checklist’s “10–20%” band) + Demis Hassabis’s CellGemma announcement with Google DeepMind’s same-day release post (Apache-licensed medicine-response prediction model on Gemma 4 — the endorsement’s referents, matched in the raw corpus)' },
   { label: 'Prior audit window', value: '12', detail: '12 Nov 26–Dec 1 posts reviewed last pass via read-only bird user-tweets audit plus the November 30 and December 1 raw batch captures (three genuinely new top-level items after the November 29, 19:26 UTC teen-sleep boundary, spanning November 30–December 1 UTC — the November 30, 18:24 UTC Levin atavistic-aging research relay; the December 1, 00:36 UTC “i’m working on #2” meme reply; and the December 1, 01:06 UTC longevity-methods tier chart, the prior pass’s newest item)' },
   { label: 'Prior sources verified', value: '2', detail: '2 sources matched last pass · Pio-Lopez and Levin, “Atavistic Genetic Expression Dissociation (AGED) During Aging: Meta-Phylostratigraphic Evidence of Cellular and Tissue-Level Phylogenetic Dissociation,” Aging Cell 25(1):e70305, first published December 8, 2025 (10.1111/acel.70305; PMID 41361829; Allen Discovery Center, Tufts — the Levin relay’s source, verified via the attached figure’s own banner, the PMC full text, and PubMed PMID 41361829) + the tier-chart image’s local OCR transcription (five tiers of six items each, from sleep/sauna/dunking at the top to scrolling-in-bed/fast food/sugar at the bottom — the self-ranking’s only read, transcribed at curation time)' },
   { label: 'Prior audit window', value: '19', detail: '19 Nov 25–29 posts reviewed last pass via read-only bird user-tweets audit plus the November 28, 29, and 30 raw batch captures (seven genuinely new top-level items plus one self-reply after the November 26, 18:40 UTC math-metabolism boundary, spanning November 27–29 UTC — the November 27, 17:21 UTC “Becoming weird” essay; the November 27, 20:14 UTC Black Friday blood-boys joke; the November 27, 21:21 UTC Kate Tolo skin-age amplification with its 21:29 UTC self-reply; the November 28, 14:47 UTC “nothing to think about” question; the November 29, 15:32 UTC indulgences analogy; the November 29, 16:38 UTC expected-life asymmetry post; and the November 29, 19:26 UTC teen-sleep claim, the prior pass’s newest item)' },
@@ -3502,11 +3559,14 @@ export const sourceCounts = [
   { label: 'Recent raw X source file', value: '82', detail: '82 unique tweet URLs · x-twitter-bryan-johnson-2026-05-22.md' },
   { label: 'Daily backfill file', value: '11', detail: '11 tweets with engagement · x-twitter-daily-2026-05-25.md' },
   { label: 'Targeted-search file', value: '92', detail: '92 unique tweet URLs · bryan-johnson-x-targeted-searches-2026-05-22.md' },
-  { label: 'Public site content', value: '117', detail: '12 knowledge pages + 105 update pages after this pass' },
+  { label: 'Public site content', value: '118', detail: '12 knowledge pages + 106 update pages after this pass' },
 ];
 
 export const curatedActivity = [
-  { date: '2026-12-02', x_post: 1, third_party: 0, wiki_update: 0, site_update: 1 },
+  { date: '2026-12-05', x_post: 0, third_party: 0, wiki_update: 0, site_update: 1 },
+  { date: '2026-12-04', x_post: 1, third_party: 0, wiki_update: 0, site_update: 1 },
+  { date: '2026-12-03', x_post: 5, third_party: 0, wiki_update: 0, site_update: 1 },
+  { date: '2026-12-02', x_post: 3, third_party: 0, wiki_update: 0, site_update: 1 },
   { date: '2026-12-01', x_post: 6, third_party: 0, wiki_update: 0, site_update: 1 },
   { date: '2026-11-30', x_post: 1, third_party: 0, wiki_update: 0, site_update: 1 },
   { date: '2026-11-29', x_post: 3, third_party: 0, wiki_update: 0, site_update: 1 },
